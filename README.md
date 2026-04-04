@@ -4,7 +4,7 @@
 
 > An intelligent Resume Optimizer web app that scans your resume using real job descriptions, finds ATS keyword gaps, and provides targeted suggestions—built with the MERN stack.
 
-![Banner](https://user-images.githubusercontent.com/placeholder/banner.png)
+**live link 👇👇👇**
 
 (https://resume-scanner-iota.vercel.app/)
 
@@ -17,12 +17,6 @@
 - **Actionable Suggestions:** Dynamic tips on how to improve content and add key sections/skills.
 - **Modern UI:** Clean, responsive frontend (React + Tailwind CSS).
 - **Open Source:** 100% free for learning and portfolio use.
-
----
-
-## 🎥 Demo
-
-![Demo GIF](https://user-images.githubusercontent.com/placeholder/demo.gif)
 
 ---
 
