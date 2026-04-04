@@ -1,8 +1,7 @@
 import axios from "axios";
 
-const API = axios.create({
-  baseURL: "http://localhost:5000/api",
-});
-
-export const analyzeResume = (formData) =>
-  API.post("/resume/analyze", formData);
+export const analyzeResume = async (formData) => {
+  return axios.post('http://localhost:5000/api/analyze', formData, {
+    headers: {'Content-Type': 'multipart/form-data'}
+  }).then(res => res.data);
+};
